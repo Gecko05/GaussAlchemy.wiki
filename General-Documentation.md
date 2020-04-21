@@ -1,5 +1,15 @@
 ## Description
 
+### Goal
+* The goal is to solve the matrix on each level according to the expected output without running out of energy. This means one should try to optimize their movements as much as possible.
+* Each *swap* and *transmutation* action costs 1 energy unit from either the *swap* or *transmutation* gauges.
+
+### Win condition
+Make the workspace matrix equal to the expected matrix.
+
+### Lose condition
+The gauges run out of energy.
+
 Everything is divided under thre main categories:
 * Drawing
 * Logic/Updating
@@ -27,13 +37,3 @@ Everything is divided under thre main categories:
 	* Number of the row
 * Additionally rows must be in the same order as they're listed to be by their *row number* member. **This is repeated information and needs refactoring.**
 * There is a special type of row called *miniRow* and it's used to represent the expected matrix. It is a simpler version of the *workspace Row* but with less members. **This needs refactoring into inheritance maybe.**
-
-### Goal
-* The goal is to solve the matrix on each level according to the expected output without running out of energy. This means one should try to optimize their movements as much as possible.
-* Each *swap* and *transmutation* action costs 1 energy unit from either the *swap* or *transmutation* gauges.
-
-### Win condition
-Make the workspace matrix equal to the expected matrix.
-
-### Lose condition
-The gauges run out of energy.
